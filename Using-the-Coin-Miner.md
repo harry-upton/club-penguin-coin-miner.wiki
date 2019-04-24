@@ -1,2 +1,1 @@
-Step 1...
-club penguin, parameters: what they mean and what to set them to/how to use the script.
+## Using the Coin Miner
